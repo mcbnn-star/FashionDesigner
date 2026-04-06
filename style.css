@@ -1,0 +1,42 @@
+body {
+background: linear-gradient(to bottom, #ffeef2, #fff);
+font-family: 'Arial', sans-serif;
+text-align: center;
+padding: 20px;
+}
+
+h1 {
+color: #ff4d88;
+font-size: 45px;
+margin-bottom: 20px;
+}
+
+p {
+font-size: 18px;
+color: #333;
+margin-bottom: 30px;
+}
+
+.menu a {
+display: block;
+margin: 15px auto;
+text-decoration: none;
+color: #333;
+font-weight: bold;
+font-size: 22px;
+width: 350px;
+padding: 10px;
+border: 2px solid #ff4d88;
+border-radius: 10px;
+transition: 0.3s;
+}
+
+.menu a:hover {
+background-color: #ff4d88;
+color: #fff;
+}
+
+img {
+border-radius: 10px;
+margin-top: 15px;
+}
